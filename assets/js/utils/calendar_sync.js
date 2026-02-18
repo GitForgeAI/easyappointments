@@ -52,7 +52,7 @@ App.Utils.CalendarSync = (function () {
 
         const redirectUrl = App.Utils.Url.siteUrl('google/oauth_callback');
 
-        const windowHandle = window.open(authUrl, 'Easy!Appointments', 'width=800, height=600');
+        const windowHandle = window.open(authUrl, 'True Hand Roofing', 'width=800, height=600');
 
         const authInterval = window.setInterval(() => {
             // When the browser redirects to the Google user consent page the "window.document" variable

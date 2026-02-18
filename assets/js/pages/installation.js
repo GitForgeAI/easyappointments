@@ -62,7 +62,7 @@ App.Pages.Installation = (function () {
             dataType: 'json',
         }).done(() => {
             $alert
-                .text('Easy!Appointments has been successfully installed!')
+                .text('Setup completed successfully!')
                 .addClass('alert-success')
                 .prop('hidden', false);
 

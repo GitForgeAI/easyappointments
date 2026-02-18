@@ -6,19 +6,15 @@
     <div id="about" class="col-lg-8 offset-lg-2">
 
         <div class="text-center my-5">
-            <img src="<?= base_url('assets/img/logo.png') ?>" alt="Easy!Appointments Logo" class="mb-5">
+            <img src="<?= base_url('assets/img/logo.png') ?>" alt="True Hand Roofing Logo" class="mb-5">
 
             <h3>
-                Easy!Appointments
+                True Hand Roofing
             </h3>
             <h6 class="text-primary">
-                Online Appointment Scheduler
+                Scheduling System
             </h6>
         </div>
-
-        <p class="mb-5">
-            <?= lang('about_app_info') ?>
-        </p>
 
         <div class="card mb-5">
             <div class="card-header">
@@ -34,56 +30,21 @@
         </div>
 
         <h4 class="fw-light text-black-50 mb-3">
-            <?= lang('support') ?>
+            Contact
         </h4>
-
-        <p>
-            <?= lang('about_app_support') ?>
-        </p>
 
         <div class="row mb-5">
             <div class="col-lg-6 mb-3">
-                <a class="btn btn-outline-secondary d-block" href="https://easyappointments.org" target="_blank">
+                <a class="btn btn-outline-secondary d-block" href="https://truehandroofing.com" target="_blank">
                     <i class="fas fa-external-link-alt me-2"></i>
-                    <?= lang('official_website') ?>
+                    truehandroofing.com
                 </a>
             </div>
 
             <div class="col-lg-6 mb-3">
-                <a class="btn btn-outline-secondary d-block"
-                   href="https://groups.google.com/forum/#!forum/easy-appointments" target="_blank">
-                    <i class="fas fa-external-link-alt me-2"></i>
-                    <?= lang('support_group') ?>
-                </a>
-            </div>
-
-            <div class="col-lg-6 mb-3">
-                <a class="btn btn-outline-secondary d-block"
-                   href="https://github.com/alextselegidis/easyappointments/issues" target="_blank">
-                    <i class="fas fa-external-link-alt me-2"></i>
-                    <?= lang('project_issues') ?>
-                </a>
-            </div>
-
-            <div class="col-lg-6 mb-3">
-                <a class="btn btn-outline-secondary d-block" href="https://facebook.com/easyappts" target="_blank">
-                    <i class="fas fa-external-link-alt me-2"></i>
-                    Facebook
-                </a>
-            </div>
-
-            <div class="col-lg-6 mb-3">
-                <a class="btn btn-outline-secondary d-block" href="https://x.com/easyappts" target="_blank">
-                    <i class="fas fa-external-link-alt me-2"></i>
-                    X.com
-                </a>
-            </div>
-
-            <div class="col-lg-6 mb-3">
-                <a class="btn btn-outline-secondary d-block" href="https://easyappointments.org/get-a-free-quote"
-                   target="_blank">
-                    <i class="fas fa-external-link-alt me-2"></i>
-                    Customize E!A
+                <a class="btn btn-outline-secondary d-block" href="tel:+17068515765">
+                    <i class="fas fa-phone me-2"></i>
+                    (706) 851-5765
                 </a>
             </div>
         </div>
@@ -93,7 +54,7 @@
         </h4>
 
         <p>
-            <?= lang('about_app_license') ?>
+            This software is licensed under the GPL-3.0 license.
         </p>
 
         <div class="mb-5">
